@@ -37,7 +37,7 @@ search_freqs = foi[search_range]
 # Average PSD across trials and time
 average_psd = np.average(tf_trials, axis=(0, 2))  # Average over trials and time
 
-# Fit Specparam (replaces FOOOF)
+# Fit Specparam 
 ff = Specparam()
 ff.fit(foi, average_psd, [1, max_freq])  
 aperiodic_spectrum = 10 ** ff._ap_fit  # Aperiodic fit
